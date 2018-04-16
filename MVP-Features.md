@@ -1,0 +1,16 @@
+These basic features will be provided:
+- [ ] Tutorial on how to play
+- [ ] Music to choose from
+- [ ] Scrolling text pulled from a dictionary
+	- [ ] Dictionary keyed by number of characters
+- [ ] Visual cues:
+	- [ ] Sliding bar with falling rectangles
+- [ ] Error handling:
+	- [ ] 1st draft: P/NP (green/red) for as large a window as possible
+	- [ ] Fail out after 20 misses
+- [ ] Score calculation
+- [ ] Settings for:
+	- [ ] Volume control: music and sound effects
+	- [ ] Keystroke feedback sound effect
+	- [ ] Difficulty: (speed of visual cues only)
+	- [ ] Pause (tap both ctrl keys)
