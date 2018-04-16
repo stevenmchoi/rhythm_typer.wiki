@@ -4,6 +4,7 @@ The following technologies will be used and considered:
 *   HTML5 canvas for rendering DOM elements
 *   React & Redux for menu/settings options panels
 *   Babel for browser compatibility
+*   `WebAudioAPI` for handling sound effects
 *   Technologies for handling syncing audio with keystrokes and storing the maps
     *   At first I was at a loss in figuring out what technologies to use
         regarding this very crucial piece of technology, until I stumbled upon
