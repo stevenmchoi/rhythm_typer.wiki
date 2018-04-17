@@ -1,6 +1,6 @@
 # w9d1
-- [ ] Finish canvas
-    - [ ] Use practice canvas from here as base/practice: https://developer.mozilla.org/en-US/docs/Games/Tutorials/2D_Breakout_game_pure_JavaScript
+- [x] Finish canvas
+    - [x] Use practice canvas from here as base/practice: https://developer.mozilla.org/en-US/docs/Games/Tutorials/2D_Breakout_game_pure_JavaScript
 - [ ] Finish dictionary
 - [ ] Choose audio technology
 - [ ] Play song from canvas w/ mute button
